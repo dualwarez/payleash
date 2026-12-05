@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.netlify
+.env
+.env.*
+*.env
+!\.env\.example
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/deployments/*.json
+!contracts/deployments/aevum.json
+.DS_Store
+*.log
+# build output created when forge is run from the repo root
+/out/
+/cache/
+# the vendored forge-std ships its own test suite and CI, neither is needed here
+contracts/lib/forge-std/test/
+contracts/lib/forge-std/.github/

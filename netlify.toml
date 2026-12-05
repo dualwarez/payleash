@@ -1,0 +1,11 @@
+[build]
+  # The web app lives in app/; the Solidity contracts live in contracts/ and are built with Foundry.
+  base = "app"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "functions"
